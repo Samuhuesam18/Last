@@ -1,0 +1,206 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+
+@media (max-width: 479px) {
+  body {
+    padding: 10px;
+  }
+
+  .menu-superior {
+    gap: 10px 15px;
+    padding: 12px;
+  }
+
+  .menu-superior a {
+    font-size: small;
+  }
+
+  .fort {
+    font-size: 2.8rem;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+  .menu-superior {
+    gap: 15px;
+  }
+}
+
+
+
+/* Fundo */
+body {
+  background-image: url(../fds.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Menu superior */
+.menu-superior {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+  padding: 15px;
+  background-color: rgba(27, 22, 43, 0.95);
+  border: 2px solid #31274c;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.menu-superior a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.menu-superior a:hover {
+  color: #ffff00;
+  transform: scale(1.05);
+}
+
+.header-projeto {
+  text-align: center;
+  margin: 15px 0 25px 0;
+}
+
+
+.fort {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #ffff00;
+  font-size: 4.5rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px 0px #000;
+  font-style: italic; 
+}
+
+.sub-fort {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #ffffff;
+  font-size: 1.2rem;
+  letter-spacing: 4px;
+  opacity: 0.7;
+  margin-top: -10px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  max-width: 1200px;
+  width: 100%;
+  padding: 10px 0;
+}
+
+/* Cards Decorados */
+.cards {
+  background-color: #1b162b;
+  border: 2px solid #31274c;
+  width: 260px;
+  height: 420px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 20px;
+  text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Efeitos Cards */
+.cards:hover {
+  transform: scale(1.04); 
+  border-color: #007bff; 
+  box-shadow: 0px 12px 30px rgba(0, 123, 255, 0.3);
+}
+
+/* Ajuste moeda */
+.container-imagem {
+  width: 110px;
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.cards .image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cards h2 {
+  font-family: 'Bebas Neue', sans-serif; 
+  color: white;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.cards p {
+  color: #b9b6c3;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding: 0 5px;
+}
+
+.preco {
+  color: #ffff00 !important;
+  font-size: 1.8rem !important;
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+}
+
+/* Botão diferente */
+.butao {
+  width: 100%;
+  background-color: #007bff;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.butao:hover {
+  background-color: #ffff00;
+}
+
+.butao:hover a {
+  color: #1b162b;
+}
+
+.butao a {
+  font-family: 'Bebas Neue', sans-serif; 
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: white;
+  display: block;
+  width: 100%;
+}

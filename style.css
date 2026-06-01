@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  background-image: url(fds.jpg), url(../fds.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Caixa principal de todas as páginas */
+.card {
+  background-color: #1b162b;
+  width: 100%;
+  max-width: 500px;
+  border: 2px solid #31274c;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+/* Título Fortnite */
+.menu {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  color: #ffff00;
+  font-size: 3.5rem;
+  text-shadow: 2px 2px 0px #000;
+}
+
+/* Botões padrões*/
+.paginas {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.paginas:hover {
+  background-color: #ffff00;
+  color: #1b162b;
+}
+
+/* Rodapé */
+.base {
+  background-color: #31274c;
+  color: #ffff00;
+  font-size: 0.9rem;
+}
+
+
+.voltar {
+  color: #ffff00;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.voltar:hover {
+  text-decoration: underline;
+}
+
+
+.campo {
+  margin-bottom: 20px;
+}
